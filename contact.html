@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Amoddou Family</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo"><span class="logo-icon">⛰️</span><span>Amoddou Family</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Accueil</a></li>
+      <li><a href="activities.html" class="nav-link">Activités</a></li>
+      <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+      <li><a href="about.html" class="nav-link">À propos</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Réserver</a>
+    <button class="nav-burger" id="nav-burger"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav-drawer" id="nav-drawer">
+    <ul>
+      <li><a href="index.html">Accueil</a></li><li><a href="activities.html">Activités</a></li>
+      <li><a href="gallery.html">Galerie</a></li><li><a href="about.html">À propos</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Réserver maintenant</a>
+  </div>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <span class="section-tag">Parlons de votre aventure</span>
+      <h1><em>Contactez</em>-nous</h1>
+      <p>Réservation, devis, questions — notre équipe vous répond rapidement.</p>
+    </div>
+  </section>
+
+  <main class="section container">
+    <div class="contact-layout">
+
+      <!-- FORM -->
+      <div class="contact-form-wrap">
+        <h2>Envoyez-nous un message</h2>
+        <form class="contact-form" id="contact-form" onsubmit="handleForm(event)">
+          <div class="cf-row">
+            <div class="cf-group">
+              <label>Prénom & Nom *</label>
+              <input type="text" name="name" placeholder="Votre nom complet" required/>
+            </div>
+            <div class="cf-group">
+              <label>Téléphone *</label>
+              <input type="tel" name="phone" placeholder="+212 6XX-XXXXXX" required/>
+            </div>
+          </div>
+          <div class="cf-group">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="votre@email.com"/>
+          </div>
+          <div class="cf-group">
+            <label>Type d'activité *</label>
+            <select name="activity" required>
+              <option value="">-- Choisir une activité --</option>
+              <option>🥾 Hiking</option>
+              <option>🏕️ Trekking multi-jours</option>
+              <option>🪂 Activités outdoor</option>
+              <option>🏙️ City Tour</option>
+              <option>🏢 Team Building Corporate</option>
+              <option>Autre / Question générale</option>
+            </select>
+          </div>
+          <div class="cf-row">
+            <div class="cf-group">
+              <label>Date souhaitée</label>
+              <input type="date" name="date"/>
+            </div>
+            <div class="cf-group">
+              <label>Nombre de participants</label>
+              <input type="number" name="participants" min="1" placeholder="ex: 4"/>
+            </div>
+          </div>
+          <div class="cf-group">
+            <label>Message</label>
+            <textarea name="message" rows="4" placeholder="Décrivez votre projet, vos questions, votre niveau..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-lg" style="width:100%">Envoyer la demande ✈️</button>
+        </form>
+        <div class="form-success" id="form-success" style="display:none">
+          <div class="fs-icon">✅</div>
+          <h3>Message envoyé !</h3>
+          <p>Notre équipe vous contactera dans les plus brefs délais. À très bientôt !</p>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="contact-info">
+        <h2>Informations de contact</h2>
+
+        <div class="ci-cards">
+          <a href="tel:+212601744987" class="ci-card">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Téléphone</strong>
+              <span>+212 601-744987</span>
+            </div>
+          </a>
+          <a href="https://web.facebook.com/Amouddoufamily" target="_blank" class="ci-card">
+            <div class="ci-icon">📘</div>
+            <div>
+              <strong>Facebook</strong>
+              <span>Amoddou Family</span>
+            </div>
+          </a>
+          <div class="ci-card">
+            <div class="ci-icon">🇲🇦</div>
+            <div>
+              <strong>Localisation</strong>
+              <span>Maroc — Atlas & Rif</span>
+            </div>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon">📅</div>
+            <div>
+              <strong>Sorties</strong>
+              <span>Chaque week-end</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-box">
+          <div class="rb-header">
+            <div class="rb-stars">★★★★★</div>
+            <strong>100% recommandé</strong>
+          </div>
+          <div class="rb-count">346 avis Google & Facebook</div>
+          <div class="rb-quotes">
+            <div class="rb-q">"Expérience incroyable !" — Sara M.</div>
+            <div class="rb-q">"Guides professionnels !" — Karim B.</div>
+            <div class="rb-q">"On reviendra !" — Fatima R.</div>
+          </div>
+        </div>
+
+        <div class="whatsapp-cta">
+          <a href="https://wa.me/212601744987" target="_blank" class="btn-whatsapp">
+            <span>💬</span> Écrire sur WhatsApp
+          </a>
+          <p>Réponse rapide garantie</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><div class="footer-logo">⛰️ Amoddou Family</div><p>Spécialiste des randonnées au Maroc.</p><div class="footer-social"><a href="https://web.facebook.com/Amouddoufamily" target="_blank" class="social-btn">Facebook</a></div></div>
+      <div class="footer-col"><h4>Activités</h4><ul><li><a href="activities.html#hiking">Hiking</a></li><li><a href="activities.html#trekking">Trekking</a></li><li><a href="activities.html#corporate">Corporate</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul class="footer-contact"><li>📞 <a href="tel:+212601744987">+212 601-744987</a></li><li>📘 <a href="https://web.facebook.com/Amouddoufamily" target="_blank">Amoddou Family</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Amoddou Family SARL</span><span>أمودّو 🇲🇦</span></div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
